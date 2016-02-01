@@ -69,8 +69,38 @@ URL: https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescuete
 }
 ```
 
-RT Team (Account)
+RT Team (Account) GET
 
+https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescueteams/account?id=00156000003o1vJAAQ
+
+``` JSON
+
+{  
+   "status":"OK",
+   "account":{  
+      "attributes":{  
+         "type":"Account",
+         "url":"/services/data/v36.0/sobjects/Account/00156000003o1vJAAQ"
+      },
+      "Id":"00156000003o1vJAAQ",
+      "Name":"Some Rescue Team",
+      "Date_Established__c":"2016-02-01",
+      "Rescue_Team_Status__c":"Pending",
+      "ShippingCity":"Torrance",
+      "ShippingState":"California",
+      "ShippingCountry":"United States",
+      "Website":"https://funraise.io",
+      "Type":"Place of Worship",
+      "RT_Site_ID__c":"1"
+   }
+}
+
+
+```
+
+https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescueteams/account
+
+RT Team (Account) PUT/POST
 ``` JSON
 
 {  
