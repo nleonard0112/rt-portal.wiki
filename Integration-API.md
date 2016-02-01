@@ -68,3 +68,29 @@ URL: https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescuete
    "RT_Site_Active__c":"true/false"
 }
 ```
+
+RT Team (Account)
+
+``` JSON
+
+{  
+   "Name":"name",
+   "Preferred_Name__c":"preferredname",
+   "Date_Established__c":"dateestablished",
+   "Date_Inactive__c":"dateinactive",
+   "Rescue_Team_Status__c":"rescueteamstatus",
+   "ShippingCity":"shippingcity",
+   "ShippingState":"shippingstate",
+   "ShippingCountry":"shippingcountry",
+   "RT_Profile_URL__c":"rtprofileurl",
+   "Facebook__c":"facebook",
+   "Facebook_Group__c":"facebookgroup",
+   "Twitter__c":"twitter",
+   "Instagram__c":"instagram",
+   "Website":"website",
+   "How_Started__c":"howstarted",
+   "Type":"type",
+   "RT_Site_ID__c":"rtsiteid"
+}
+
+```
