@@ -1,4 +1,43 @@
-RT User (Contact)
+RT User (Contact) Get
+
+URL: https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescueteams/contact?id=00356000003EbIO
+
+```JSON
+
+{  
+   "status":"OK",
+   "contact":{  
+      "attributes":{  
+         "type":"Contact",
+         "url":"/services/data/v36.0/sobjects/Contact/00356000003EbIOAA0"
+      },
+      "Id":"00356000003EbIOAA0",
+      "FirstName":"Jason",
+      "LastName":"Swenski",
+      "Preferred_Name__c":"Jason",
+      "Email":"jason@funraise.io",
+      "Birthdate":"1985-12-28",
+      "Ethnicity__c":"White",
+      "RT_Site_Active__c":true,
+      "RT_Site_ID__c":"123",
+      "Graduation_Date__c":"2008-12-18",
+      "Skype_ID__c":"jswenski",
+      "Phone":"(555) 555-5555",
+      "Facebook_URL__c":"https://www.facebook.com/public/Jason-Swenski",
+      "MailingStreet":"32583 Carmel Way",
+      "MailingCity":"Union City",
+      "MailingState":"CA",
+      "MailingPostalCode":"94587",
+      "MailingCountry":"USA"
+   }
+}
+
+
+```
+
+RT User (Contact) Create/Update
+
+URL: https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescueteams/contact
 
 ```json
 {  
@@ -6,6 +45,9 @@ RT User (Contact)
    "LastName":"Swenski",
    "Preferred_Name__c":"Jason",
    "Email":"jason@example.com",
+   "Birthdate":"1985-12-28",
+   "Ethnicity__c":"White",
+   "Graduation_Date__c":"2008-12-18",
    "npe01__AlternateEmail__c":"other@example.com",
    "Phone":"5555555555",
    "Skype_Id__c":"jswenski",
