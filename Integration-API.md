@@ -124,3 +124,54 @@ RT Team (Account) PUT/POST
 }
 
 ```
+
+
+RT Team Member (Affiliation) GET
+
+https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescueteams/affiliation?id=a0C56000000WH3K
+
+```JSON
+
+{  
+   "status":"OK",
+   "affiliation":{  
+      "attributes":{  
+         "type":"npe5__Affiliation__c",
+         "url":"/services/data/v36.0/sobjects/npe5__Affiliation__c/a0C56000000WH3KEAW"
+      },
+      "Id":"a0C56000000WH3KEAW",
+      "npe5__StartDate__c":"2016-01-14",
+      "npe5__Status__c":"Current",
+      "Rescue_Team_Role__c":"President",
+      "npe5__Contact__c":"00356000003EbIOAA0",
+      "npe5__Organization__c":"00156000003o1vJAAQ",
+      "npe5__EndDate__c":"2016-02-01",
+      "Title__c":"Supreme Leader",
+      "RT_Site_ID__c":"1"
+   }
+}
+
+```
+
+
+RT Team Member (Affiliation) POST/PUT
+
+https://rtdev-libertyinnorthkorea.cs42.force.com/services/apexrest/rescueteams/affiliation
+
+```JSON
+
+{  
+   
+  "Id":"a0C56000000WH3KEAW",
+  "npe5__StartDate__c":"2016-01-14",
+  "npe5__Status__c":"Current",
+  "Rescue_Team_Role__c":"President",
+  "npe5__Contact__c":"00356000003EbIOAA0",
+  "npe5__Organization__c":"00156000003o1vJAAQ",
+  "npe5__EndDate__c":"2016-02-01",
+  "Title__c":"Supreme Leader",
+  "RT_Site_ID__c":"1"
+   
+}
+
+```
